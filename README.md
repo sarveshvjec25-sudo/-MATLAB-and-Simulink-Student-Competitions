@@ -1,50 +1,102 @@
 # MATLAB and Simulink Student Competitions
 
-A repository for MATLAB and Simulink projects created for student competitions, workshops, and technical challenges.
+## Challenge 61 – AI & Data Intelligence
 
-## Contents
+Welcome to my learning repository for the **MATLAB and Simulink Student Competitions**, organised by MathWorks.
 
-Add your MATLAB scripts, Simulink models, documentation, and supporting data here. Suggested organization:
+This repository documents my weekly learning progress, programming practice, logical problem-solving exercises and exploration of AI & Data Intelligence concepts.
+
+## 🎯 Objectives
+
+- Develop basic Python programming skills.
+- Improve logical thinking and problem-solving.
+- Understand variables, data types and input/output.
+- Practise conditional statements and loops.
+- Learn basic data literacy concepts.
+- Explore MATLAB and Simulink fundamentals.
+- Maintain programming exercises using Git and GitHub.
+
+## 🛠️ Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python | Programming practice |
+| Jupyter Notebook | Writing and executing Python code |
+| Git | Version control |
+| GitHub | Code storage and progress tracking |
+| MATLAB | Numerical computing and programming |
+| Simulink | Model-based simulation |
+
+## 📚 Weekly Learning Progress
+
+### Week 1 – Programming Fundamentals
+
+**Activities:**
+- Completed Python baseline assessment.
+- Set up Python and Jupyter Notebook.
+- Practised variables and data types.
+- Learned input and output operations.
+- Practised conditional statements.
+- Worked on for and while loops.
+- Created a GitHub repository.
+
+**Learning Outcomes:**
+- Basic understanding of Python.
+- Improved programming logic.
+- Familiarity with Jupyter Notebook.
+- Basic knowledge of Git and GitHub.
+
+### Week 2 – Planned Activities
+
+- Practise Python functions and lists.
+- Explore basic data analysis.
+- Learn MATLAB fundamentals.
+- Understand basic Simulink models.
+- Upload new exercises and learning outcomes.
+
+## 📂 Repository Structure
 
 ```text
-models/         Simulink (.slx) models
-scripts/        MATLAB (.m) scripts
-data/           Input data and test datasets
-docs/           Reports and project documentation
-results/        Generated plots, logs, and exported results
+MATLAB-and-Simulink-Student-Competitions/
+│
+├── README.md
+│
+├── Week-1/
+│   ├── Python_Baseline_Assessment.ipynb
+│   ├── Variables_and_DataTypes.ipynb
+│   ├── Conditional_Statements.ipynb
+│   ├── Loop_Exercises.ipynb
+│   └── Learning_Log.md
+│
+├── Week-2/
+│   └── (Upcoming exercises)
+│
+└── Evidence/
+    └── (Screenshots of completed activities)
 ```
 
-## Requirements
+## 💡 Skills Being Developed
 
-- MATLAB
-- Simulink
-- Any additional MATLAB Toolboxes required by a project
+- Python Programming
+- Logical Thinking
+- Problem Solving
+- Data Literacy
+- MATLAB Fundamentals
+- Simulink Basics
+- Version Control
 
-Open the repository folder in MATLAB and add the required project folders to the MATLAB path when applicable.
+## 📈 Learning Goal
 
-## Getting Started
+My goal is to strengthen my programming and analytical skills, understand MATLAB and Simulink tools, and gradually apply these concepts to AI and Data Intelligence applications.
 
-1. Clone the repository:
+## 👩‍💻 About This Repository
 
-   ```bash
-git clone https://github.com/sarveshvjec25-sudo/-MATLAB-and-Simulink-Student-Competitions.git
-cd -MATLAB-and-Simulink-Student-Competitions
-   ```
+This repository is maintained as part of my weekly student progress activities under **BIT Open Hiring Challenges**.
 
-2. Open MATLAB and set the repository directory as the current folder.
+**Challenge:** 61 – MATLAB and Simulink Student Competitions  
+**Domain:** AI & Data Intelligence  
+**Institution:** Bannari Amman Institute of Technology
 
-3. Open the relevant `.slx` model or run the MATLAB entry-point script for the competition project.
+---
 
-## Contributing
-
-Contributions are welcome. Please:
-
-1. Create a new branch.
-2. Place related files in the appropriate project folders.
-3. Document required toolboxes and setup steps.
-4. Test scripts and models before opening a pull request.
-5. Avoid committing generated or large binary files unless they are needed.
-
-## License
-
-Add a license if you intend to allow reuse and contributions under specific terms.
+*Learning step by step, building skills through practice!* 🚀
